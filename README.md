@@ -1,7 +1,6 @@
 ![LYFERO - copia](https://github.com/user-attachments/assets/e77c1498-6cba-413c-b147-1b43d649fc4e)
 <br>
 <p align="center"> 
-	<img src="https://komarev.com/ghpvc/?username=Lyfero&label=Profile%20views&color=0047AB&style=plastic?" alt="Lyfero" height=25px, width=160px/> 
 	<!---
 		<a href = "https://commits.top/egypt.html" target="_blank">
 			<img src="https://aktive.tk/egypt/Lyfero?color=red" alt="Most Active Users" target="_blank" height=25px, width=250px/> 
