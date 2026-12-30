@@ -5,14 +5,10 @@
     width="100%"
   />
 </p>
-
-<br>
-
 <p align="center">
   <a href="https://committers.top/colombia.html" target="_blank">
   </a>
-</p>	
-## Meet the developer
+</p>
 <br>
 
 - 5th-semester **Software Engineering** student at `Tecnológico Comfenalco`.
