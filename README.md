@@ -11,7 +11,7 @@
 </p>
 <br>
 
-- 5th-semester **Software Engineering** student at `Tecnológico Comfenalco`.
+- 8th-semester **Software Engineering** student at `Tecnológico Comfenalco`.
 - Focused on `AI`, `Web Development`, and `App Development`.
 - Passionate about solving problems through technology.
 - Active participant in coding competitions.
