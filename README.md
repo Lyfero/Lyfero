@@ -1,4 +1,4 @@
-![LYFERO - copia](https://github.com/user-attachments/assets/e77c1498-6cba-413c-b147-1b43d649fc4e)<p align="center">
+
   <img
     src="https://i.postimg.cc/7PmW4KJY/AC2C0549-9C4B-489C-9D21-0F2BD9D962C9.png"
     alt="Security Intelligence"
