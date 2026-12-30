@@ -9,7 +9,9 @@
   <a href="https://committers.top/colombia.html" target="_blank">
   </a>
 </p>
-<br>
+<br><p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Lyfero&label=PROFILE+VIEWS&color=555555&style=flat-square" alt="Profile Views"/>
+</p>
 
 - 8th-semester **Software Engineering** student at `Tecnológico Comfenalco`.
 - Focused on `AI`, `Web Development`, and `App Development`.
